@@ -1,0 +1,16 @@
+category,value,sign_ins
+method,password,5546
+method,password+sms,3198
+method,password+app,1296
+method,passkey,322
+app,Mail,4141
+app,Roster,2178
+app,Booking Console,1623
+app,Bus Tracking,1202
+app,VPN,825
+app,Finance System,221
+app,Admin Portal,172
+country,India,9696
+country,Other,651
+country,Nepal,8
+country,Singapore,7

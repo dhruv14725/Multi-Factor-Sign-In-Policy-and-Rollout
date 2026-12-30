@@ -1,0 +1,5 @@
+group,second_step,cost_inr_per_person,reason
+Smartphone users on personal computers,Passkey on own phone,0,Strong phishing-resistant factor; cannot be tricked out of the person; QR flow supports shared-computer sign-in if needed.
+No-smartphone staff,Security key,1900,Works without a smartphone and on shared computers; not easily tricked out of a person. Issue a spare key through controlled process.
+Shared-computer users (including depot/counter staff),Security key,1900,Works on shared computers and avoids leaving a phone signed in; no code is typed or spoken to a caller.
+Finance and IT (high-risk access),Security key,1900,Required for high-risk access because the options list says it cannot be tricked out of a person.

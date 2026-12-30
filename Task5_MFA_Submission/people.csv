@@ -1,0 +1,209 @@
+account,kind,department,has_smartphone,uses_shared_computer,sign_in_today
+GCL001,person,Call centre,yes,no,password
+GCL002,person,Call centre,yes,no,password
+GCL003,person,Call centre,yes,no,password+sms
+GCL004,person,Call centre,yes,no,password+sms
+GCL005,person,Call centre,yes,no,password+sms
+GCL006,person,Call centre,yes,no,password+sms
+GCL007,person,Call centre,yes,no,password
+GCL008,person,Call centre,yes,no,password+sms
+GCL009,person,Call centre,yes,no,password+sms
+GCL010,person,Call centre,yes,no,password+sms
+GCL011,person,Call centre,yes,no,password+sms
+GCL012,person,Call centre,yes,no,password
+GCL013,person,Call centre,yes,no,password
+GCL014,person,Call centre,yes,no,password
+GCL015,person,Call centre,yes,no,password
+GCL016,person,Call centre,yes,no,password+app
+GCL017,person,Call centre,yes,no,password
+GCL018,person,Call centre,yes,no,password
+GCL019,person,Call centre,yes,no,password+app
+GCL020,person,Call centre,yes,no,password+app
+GCL021,person,Call centre,yes,no,password
+GCL022,person,Call centre,yes,no,password
+GCL023,person,Call centre,yes,no,password+app
+GCL024,person,Call centre,yes,no,password+sms
+GCL025,person,Call centre,yes,no,password
+GCL026,person,Call centre,yes,no,password+sms
+GCL027,person,Call centre,yes,no,password
+GCL028,person,Call centre,yes,no,password+sms
+GCL029,person,Call centre,yes,no,password+sms
+GCL030,person,Call centre,yes,no,password
+GCL031,person,Call centre,no,no,password
+GCL032,person,Call centre,yes,no,password
+GCL033,person,Call centre,yes,no,password
+GCL034,person,Call centre,yes,no,password+sms
+GCL035,person,Call centre,yes,no,password+app
+GCL036,person,Call centre,yes,no,password
+GCL037,person,Call centre,yes,no,password
+GCL038,person,Call centre,yes,no,password+app
+GCL039,person,Call centre,yes,no,password
+GCL040,person,Call centre,yes,no,password
+GCL041,person,Call centre,yes,no,password
+GCL042,person,Call centre,yes,no,password
+GCL043,person,Call centre,yes,no,password+sms
+GCL044,person,Call centre,yes,no,password
+GCL045,person,Call centre,yes,no,password
+GCL046,person,Call centre,yes,no,password+sms
+GCL047,person,Call centre,no,no,password+sms
+GCL048,person,Call centre,yes,no,password
+GCL049,person,Call centre,yes,no,password
+GCL050,person,Call centre,yes,no,password+sms
+GCL051,person,Call centre,yes,no,password+sms
+GCL052,person,Call centre,yes,no,password
+GCL053,person,Call centre,yes,no,passkey
+GCL054,person,Call centre,yes,no,password
+GCL055,person,Call centre,yes,no,password
+GCL056,person,Call centre,yes,no,password+sms
+GCL057,person,Call centre,yes,no,password+sms
+GCL058,person,Call centre,yes,no,password+sms
+GCL059,person,Call centre,yes,no,password+sms
+GCL060,person,Call centre,yes,no,password
+GCL061,person,Call centre,yes,no,password
+GCL062,person,Call centre,yes,no,password+sms
+GCL063,person,Call centre,yes,no,password
+GCL064,person,Call centre,yes,no,password
+GCL065,person,Depots,no,yes,password
+GCL066,person,Depots,no,no,password+sms
+GCL067,person,Depots,no,no,password
+GCL068,person,Depots,yes,yes,passkey
+GCL069,person,Depots,yes,no,password+sms
+GCL070,person,Depots,no,no,password+sms
+GCL071,person,Depots,yes,no,password
+GCL072,person,Depots,yes,yes,password+sms
+GCL073,person,Depots,yes,no,password
+GCL074,person,Depots,yes,no,password+sms
+GCL075,person,Depots,no,yes,password
+GCL076,person,Depots,no,yes,password+sms
+GCL077,person,Depots,yes,no,password
+GCL078,person,Depots,yes,yes,password
+GCL079,person,Depots,yes,no,password+sms
+GCL080,person,Depots,no,yes,password
+GCL081,person,Depots,yes,no,password+sms
+GCL082,person,Depots,yes,no,password+sms
+GCL083,person,Depots,yes,yes,password+app
+GCL084,person,Depots,no,no,password
+GCL085,person,Depots,yes,no,password+sms
+GCL086,person,Depots,yes,no,password
+GCL087,person,Depots,yes,yes,password
+GCL088,person,Depots,no,yes,password+sms
+GCL089,person,Depots,yes,no,password+sms
+GCL090,person,Depots,no,no,password
+GCL091,person,Depots,no,no,password+sms
+GCL092,person,Depots,yes,yes,password
+GCL093,person,Depots,yes,no,password
+GCL094,person,Depots,yes,yes,password+sms
+GCL095,person,Depots,no,yes,password
+GCL096,person,Depots,yes,yes,password
+GCL097,person,Depots,yes,yes,password
+GCL098,person,Depots,no,yes,password
+GCL099,person,Depots,no,no,password
+GCL100,person,Depots,yes,yes,password+app
+GCL101,person,Depots,yes,no,password+sms
+GCL102,person,Depots,yes,yes,password+sms
+GCL103,person,Depots,no,no,password
+GCL104,person,Depots,yes,yes,password+sms
+GCL105,person,Depots,yes,yes,password+app
+GCL106,person,Depots,yes,no,password
+GCL107,person,Depots,no,yes,password+sms
+GCL108,person,Depots,yes,no,password+app
+GCL109,person,Depots,yes,no,password
+GCL110,person,Depots,yes,yes,password+sms
+GCL111,person,Depots,no,no,password+sms
+GCL112,person,Depots,no,no,password
+GCL113,person,Depots,yes,no,password
+GCL114,person,Depots,yes,yes,password
+GCL115,person,Depots,yes,yes,password+sms
+GCL116,person,Depots,yes,no,password+sms
+GCL117,person,Depots,yes,no,password+app
+GCL118,person,Depots,yes,yes,password+sms
+GCL119,person,Depots,yes,yes,password
+GCL120,person,Depots,yes,no,password
+GCL121,person,Depots,yes,yes,password+sms
+GCL122,person,Depots,yes,no,password
+GCL123,person,Depots,yes,yes,password+sms
+GCL124,person,Depots,no,yes,password
+GCL125,person,Depots,yes,no,password
+GCL126,person,Depots,yes,yes,passkey
+GCL127,person,Depots,yes,no,password+sms
+GCL128,person,Depots,yes,yes,password+sms
+GCL129,person,Depots,yes,yes,password
+GCL130,person,Depots,yes,no,password
+GCL131,person,Depots,yes,yes,password+sms
+GCL132,person,Depots,no,no,password
+GCL133,person,Depots,no,yes,password+sms
+GCL134,person,Depots,no,no,password+sms
+GCL135,person,Depots,yes,yes,password
+GCL136,person,Depots,yes,yes,password
+GCL137,person,Depots,yes,no,password+sms
+GCL138,person,Depots,yes,no,password
+GCL139,person,Depots,no,yes,password+sms
+GCL140,person,Depots,yes,yes,password
+GCL141,person,Depots,no,yes,password+sms
+GCL142,person,Depots,yes,no,password+app
+GCL143,person,Finance,yes,no,password+app
+GCL144,person,Finance,yes,no,password+app
+GCL145,person,Finance,yes,no,passkey
+GCL146,person,Finance,yes,no,password+app
+GCL147,person,Finance,yes,no,password+app
+GCL148,person,Finance,yes,no,password+app
+GCL149,person,Finance,yes,no,password+app
+GCL150,person,Finance,yes,no,password+app
+GCL151,person,Finance,yes,no,password+sms
+GCL152,person,Finance,yes,no,password+app
+GCL153,person,Finance,no,no,password+sms
+GCL154,person,Finance,yes,no,password+app
+GCL155,person,Finance,yes,no,password+app
+GCL156,person,Finance,yes,no,passkey
+GCL157,person,Head office,yes,no,password
+GCL158,person,Head office,no,no,password+sms
+GCL159,person,Head office,yes,no,passkey
+GCL160,person,Head office,no,no,password
+GCL161,person,Head office,yes,no,password+sms
+GCL162,person,Head office,yes,no,password
+GCL163,person,Head office,yes,no,password
+GCL164,person,Head office,yes,no,password
+GCL165,person,Head office,yes,no,password
+GCL166,person,Head office,yes,no,password+sms
+GCL167,person,Head office,yes,no,password
+GCL168,person,Head office,yes,no,password
+GCL169,person,Head office,yes,no,password+sms
+GCL170,person,Head office,yes,no,password+sms
+GCL171,person,Head office,yes,no,password+sms
+GCL172,person,Head office,yes,no,password
+GCL173,person,Head office,yes,no,password
+GCL174,person,Head office,yes,no,password
+GCL175,person,Head office,yes,no,password
+GCL176,person,Head office,yes,no,password+sms
+GCL177,person,Head office,yes,no,password
+GCL178,person,Head office,no,no,password+sms
+GCL179,person,Head office,yes,no,password
+GCL180,person,Head office,no,no,password
+GCL181,person,Head office,yes,no,password
+GCL182,person,Head office,no,no,password+sms
+GCL183,person,Head office,yes,no,password
+GCL184,person,Head office,yes,no,password
+GCL185,person,Head office,yes,no,password
+GCL186,person,Head office,no,no,password
+GCL187,person,Head office,yes,no,password+sms
+GCL188,person,Head office,yes,no,password+sms
+GCL189,person,Head office,yes,no,password
+GCL190,person,Head office,yes,no,password
+GCL191,person,Head office,yes,no,password
+GCL192,person,Head office,yes,no,password
+GCL193,person,Head office,yes,no,password
+GCL194,person,Head office,yes,no,password
+GCL195,person,Head office,yes,no,password+app
+GCL196,person,Head office,yes,no,password
+GCL197,person,IT,yes,no,password+app
+GCL198,person,IT,yes,no,password+app
+GCL199,person,IT,yes,no,password+app
+GCL200,person,IT,no,no,password+sms
+GCL201,person,IT,yes,no,password+app
+GCL202,person,IT,yes,no,password+app
+GCL203,person,IT,yes,no,password+app
+GCL204,person,IT,yes,no,passkey
+svc-backup,service,IT,,,password
+svc-sms,service,IT,,,password
+svc-scanner,service,IT,,,password
+emergency-admin,emergency,IT,,,password

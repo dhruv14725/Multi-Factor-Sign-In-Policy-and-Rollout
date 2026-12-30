@@ -1,0 +1,21 @@
+time,account,app,method,device,managed_device,country,protocol,result,policy_decision,reason
+2026-11-02 06:02:11,GCL080,Mail,password,SHARED-6,yes,India,modern,success,ASK,Password only requires a second step
+2026-11-02 06:02:22,GCL104,Roster,password+sms,D-104,no,India,modern,success,ASK,SMS on unmanaged device
+2026-11-02 06:02:26,GCL111,Mail,password+sms,D-111,no,India,modern,success,ASK,SMS on unmanaged device
+2026-11-02 06:03:06,GCL130,Mail,password,D-130,no,India,modern,success,ASK,Password only requires a second step
+2026-11-02 06:03:35,GCL088,Roster,password+sms,SHARED-6,yes,India,modern,success,ALLOW,SMS on managed device
+2026-11-02 06:04:48,GCL141,Bus Tracking,password+sms,SHARED-6,yes,India,modern,success,ALLOW,SMS on managed device
+2026-11-02 06:05:17,GCL028,Mail,password+sms,D-028,yes,India,modern,success,ALLOW,SMS on managed device
+2026-11-02 06:06:33,GCL051,Booking Console,password+sms,D-051,yes,India,modern,success,ALLOW,SMS on managed device
+2026-11-02 06:10:58,GCL142,Mail,password+app,D-142,no,India,modern,success,ALLOW,Normal app with strong second step
+2026-11-02 06:11:41,GCL048,Mail,password,D-048,yes,India,modern,success,ASK,Password only requires a second step
+2026-11-24 01:30:00,GCL140,Mail,password,unknown,no,Other,modern,failed,BLOCK,Foreign country without matching approved trip
+2026-11-24 01:30:09,GCL174,Mail,password,unknown,no,Other,modern,failed,BLOCK,Foreign country without matching approved trip
+2026-11-24 01:31:48,GCL140,Mail,password,unknown,no,Other,modern,failed,BLOCK,Foreign country without matching approved trip
+2026-11-24 01:31:57,GCL181,Mail,password,unknown,no,India,modern,failed,ASK,Password only requires a second step
+2026-11-24 01:32:06,GCL080,Mail,password,unknown,no,India,modern,failed,ASK,Password only requires a second step
+2026-11-16 09:12:41,GCL172,VPN,password,D-172,yes,Nepal,modern,success,BLOCK,High app requires password+app or passkey
+2026-11-16 10:11:37,GCL172,Mail,password,D-172,yes,Nepal,modern,success,ASK,Password only requires a second step
+2026-11-23 13:02:46,GCL166,Mail,password+sms,D-166,no,Singapore,modern,success,ASK,SMS on unmanaged device
+2026-11-02 09:42:32,GCL153,Finance System,password+sms,D-153,yes,India,modern,success,BLOCK,High app requires password+app or passkey
+2026-11-02 09:15:11,GCL193,VPN,password,D-193,no,India,modern,success,BLOCK,High app requires password+app or passkey

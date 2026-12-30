@@ -1,0 +1,6 @@
+option,needs,cost_inr_per_person,can_be_tricked_out_of_a_person,works_on_shared_computer
+Passkey on own phone,smartphone,0,no,"yes, with a QR code"
+Security key,USB port,1900,no,yes
+Code app,smartphone,0,yes,yes
+SMS code,any phone,18,yes,yes
+Printed one-time codes,nothing,5,yes,yes
